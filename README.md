@@ -1,26 +1,21 @@
-#About Me
+# Hi there, I'm Christin MP 👋
 
-I'm Christin MP, a passionate and driven second-year Computer Science and Engineering student at  Government Engineering College.Wayanad  With a strong foundation in programming languages like Python and C, I am actively building skills in web development (HTML, CSS, JavaScript), algorithms, and data structures to enhance my software engineering expertise.
+I am a Computer Science and Engineering undergrad at Government Engineering College, Wayanad, with a strong focus on software engineering and full-stack web development. I thrive on solving complex algorithmic challenges and writing clean, efficient code that translates into impactful, real-world solutions.
 
-I'm highly interested in ethical hacking, particularly in exploring cybersecurity tools like Kali Linux, and I'm expanding my knowledge in automation, web scraping (Beautiful Soup), and PDF manipulation with Python. I also enjoy working on algorithmic challenges, seeking to write efficient and clean code.
-Beyond coding, I aspire to become an entrepreneur, combining technical skills with innovative business ideas. I’m keen on learning graphic design, understanding the market, and discovering ways to creatively leverage my talents.
+Beyond the terminal, I have a deep interest in the intersection of technology and business. My ultimate goal is to leverage my technical expertise and entrepreneurial mindset to build scalable products that drive innovation.
 
-Currently, I'm focused on building a strong portfolio, exploring internship opportunities, and preparing for a future in software engineering. I aim to work with top companies, apply my knowledge to real-world problems, and eventually create impactful solutions as a tech entrepreneur.
-future in software engineering
+### 🎯 Current Focus
+- 🔭 Actively contributing to Open Source software, with a current focus on **The Mifos Initiative**.
+- 🌱 Deepening my expertise in **Full-Stack Web Development** (MERN stack & Python) and modern UI architecture.
+- ⚙️ Building robust, scalable applications in a native Linux environment.
 
--Reach out : christinmp07@gmail.com
+### 🛠️ Technical Arsenal
+- **Languages:** Python, JavaScript (ES6+), C, HTML/CSS
+- **Frameworks & Libraries:** React.js, Node.js, Express.js
+- **Databases & Tools:** MongoDB, Git, GitHub, Linux (Fedora)
+- **Core Competencies:** Data Structures & Algorithms, Object-Oriented Programming, Problem Solving
 
-<!--
-**Chrizz-coder/Chrizz-coder** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 📫 Let's Connect
+Whether it's discussing open-source collaborations, software architecture, or startup ideas, my inbox is always open.
+- **Email:** christinmp07@gmail.com
+- **LinkedIn:** [linkedin.com/in/christin-mp](https://www.linkedin.com/in/christin-mp)
