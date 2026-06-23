@@ -1,21 +1,27 @@
 # Hi there, I'm Christin MP 👋
 
-I am a Computer Science and Engineering undergrad at Government Engineering College, Wayanad, with a strong focus on software engineering and full-stack web development. I thrive on solving complex algorithmic challenges and writing clean, efficient code that translates into impactful, real-world solutions.
+I am a Computer Science and Engineering student at Government Engineering College, Wayanad, passionate about software engineering, full-stack web development, and problem-solving.
 
-Beyond the terminal, I have a deep interest in the intersection of technology and business. My ultimate goal is to leverage my technical expertise and entrepreneurial mindset to build scalable products that drive innovation.
+I enjoy building practical applications, learning modern technologies, and continuously improving my skills through hands-on projects. My long-term goal is to combine technology and entrepreneurship to create impactful and scalable products.
 
-### 🎯 Current Focus
-- 🔭 Actively contributing to Open Source software, with a current focus on **The Mifos Initiative**.
-- 🌱 Deepening my expertise in **Full-Stack Web Development** (MERN stack & Python) and modern UI architecture.
-- ⚙️ Building robust, scalable applications in a native Linux environment.
+## 🎯 Current Focus
 
-### 🛠️ Technical Arsenal
-- **Languages:** Python, JavaScript (ES6+), C, HTML/CSS
-- **Frameworks & Libraries:** React.js, Node.js, Express.js
-- **Databases & Tools:** MongoDB, Git, GitHub, Linux (Fedora)
-- **Core Competencies:** Data Structures & Algorithms, Object-Oriented Programming, Problem Solving
+* 🌱 Learning and building with the MERN Stack
+* 💻 Strengthening Data Structures & Algorithms and problem-solving skills
+* 🚀 Developing full-stack projects and exploring AI-powered applications
+* 🐧 Working primarily in a Linux (Fedora) development environment
 
-### 📫 Let's Connect
-Whether it's discussing open-source collaborations, software architecture, or startup ideas, my inbox is always open.
-- **Email:** christinmp07@gmail.com
-- **LinkedIn:** [linkedin.com/in/christin-mp](https://www.linkedin.com/in/christin-mp)
+## 🛠️ Skills
+
+**Languages:** JavaScript, Python, C, HTML, CSS
+
+**Technologies:** React.js, Node.js, Express.js, MongoDB
+
+**Tools:** Git, GitHub, Linux (Fedora), VS Code
+
+**Core Concepts:** Data Structures & Algorithms, Object-Oriented Programming, REST APIs
+
+## 📫 Connect With Me
+
+* Email: [christinmp07@gmail.com](mailto:christinmp07@gmail.com)
+* LinkedIn: linkedin.com/in/christin-mp
