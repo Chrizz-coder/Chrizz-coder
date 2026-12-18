@@ -1,27 +1,16 @@
-# Hi there, I'm Christin MP 👋
+![Christin MP, full-stack developer. A trail of light connects stars above the hills of Wayanad, Kerala.](assets/wayanad.gif)
 
-I am a Computer Science and Engineering student at Government Engineering College, Wayanad, passionate about software engineering, full-stack web development, and problem-solving.
+I’m a third-year computer science student at **Government Engineering College, Wayanad**. I build web apps on Fedora and I’m looking for a **full-stack, frontend or backend internship**.
 
-I enjoy building practical applications, learning modern technologies, and continuously improving my skills through hands-on projects. My long-term goal is to combine technology and entrepreneurship to create impactful and scalable products.
+[Resume (PDF)](resume/Christin_MP.pdf) · [LinkedIn](https://www.linkedin.com/in/christin-mp/) · [Email](mailto:christinmp07@gmail.com)
 
-## 🎯 Current Focus
+## Selected projects
 
-* 🌱 Learning and building with the MERN Stack
-* 💻 Strengthening Data Structures & Algorithms and problem-solving skills
-* 🚀 Developing full-stack projects and exploring AI-powered applications
-* 🐧 Working primarily in a Linux (Fedora) development environment
+**[Social Networking Platform](https://github.com/Chrizz-coder/social_media_application)**  
+I built a live notification feed with GraphQL subscriptions and used Neo4j to track who follows whom.
 
-## 🛠️ Skills
+**[StoryShare](https://github.com/Chrizz-coder/story_share)**  
+Recipients can open any of five interactive greetings without signing in. In the [photo album](https://github.com/Chrizz-coder/story_share/blob/main/docs/evidence/after/film-1440.jpg), autoplay pauses when you change photos manually.
 
-**Languages:** JavaScript, Python, C, HTML, CSS
-
-**Technologies:** React.js, Node.js, Express.js, MongoDB
-
-**Tools:** Git, GitHub, Linux (Fedora), VS Code
-
-**Core Concepts:** Data Structures & Algorithms, Object-Oriented Programming, REST APIs
-
-## 📫 Connect With Me
-
-* Email: [christinmp07@gmail.com](mailto:christinmp07@gmail.com)
-* LinkedIn: linkedin.com/in/christin-mp
+**[E-Commerce API](https://github.com/Chrizz-coder/online-store-mern)**  
+This Express API checks stock by size and colour, calculates order totals and verifies Razorpay payment signatures.
